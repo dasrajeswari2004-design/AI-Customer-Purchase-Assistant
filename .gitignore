@@ -1,0 +1,8 @@
+
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+chat_history/chat_history.json
+Customer_Purchase_analysis.xlsx
